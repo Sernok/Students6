@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Основные цвета -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Цвета для приложения "Результаты аттестации" -->
+    <color name="primary">#6200EE</color>
+    <color name="primary_dark">#3700B3</color>
+    <color name="primary_light">#BB86FC</color>
+
+    <!-- Фоновые цвета -->
+    <color name="background">#F5F5F5</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="card_background">#FFFFFF</color>
+
+    <!-- Текстовые цвета -->
+    <color name="text_primary">#DE000000</color>
+    <color name="text_secondary">#8A000000</color>
+    <color name="text_hint">#61000000</color>
+    <color name="text_white">#FFFFFF</color>
+
+    <!-- Цвета для оценок -->
+    <color name="grade_excellent">#4CAF50</color>  <!-- Зеленый для 5 -->
+    <color name="grade_good">#2196F3</color>      <!-- Синий для 4 -->
+    <color name="grade_satisfactory">#FF9800</color> <!-- Оранжевый для 3 -->
+    <color name="grade_unsatisfactory">#F44336</color> <!-- Красный для 2 -->
+
+    <!-- Акцентные цвета -->
+    <color name="accent">#03DAC5</color>
+    <color name="error">#B00020</color>
+    <color name="success">#4CAF50</color>
+    <color name="warning">#FFC107</color>
+    <color name="info">#2196F3</color>
+
+    <!-- Дополнительные цвета -->
+    <color name="light_gray">#E0E0E0</color>
+    <color name="medium_gray">#9E9E9E</color>
+    <color name="dark_gray">#616161</color>
+
+    <!-- Полупрозрачные версии основного цвета для фонов и эффектов -->
+    <color name="primary_transparent_10">#1A6200EE</color>
+    <color name="primary_transparent_20">#336200EE</color>
+    <color name="primary_transparent_50">#806200EE</color>
+    <color name="grade_5">#4CAF50</color>  <!-- Зеленый -->
+    <color name="grade_4">#2196F3</color>  <!-- Синий -->
+    <color name="grade_3">#FF9800</color>  <!-- Оранжевый -->
+    <color name="grade_2">#F44336</color>  <!-- Красный -->
+
+    <color name="selected_item">#E8F0FE</color>  <!-- Светло-голубой для выделения -->
+    <!-- Цвет для rect.xml фона (фиолетовый полупрозрачный) -->
+    <color name="rect_background">#99000099</color>
+</resources>
